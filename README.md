@@ -61,13 +61,13 @@ An animated OpenGL airport with day/night, rain, wind and moving planes and cars
 </table>
 
 <details>
-<summary><b>📂 More projects and research</b></summary>
+<summary><b>📂 More projects, reports and research (click to expand)</b></summary>
 <br/>
 
 | Project | What it is |
 |---|---|
-| 🚗 **Emergency Car Service Platform** | Roadside help requests, maintenance booking and auto parts e-commerce (project management plan) |
-| 🌾 **Farmer Support App** | Mobile/web app for crop guidance, weather and market prices (SRS, design, Git workflow, testing) |
+| 🚗 **[Emergency Car Services – Project Management Plan](https://github.com/shadman-Browncheez/emergency-car-services-pmp)** | COCOMO estimation, WBS, budget, critical-path schedule and risk analysis for a roadside-assistance platform |
+| 🌾 **[Farmer Support App – SE Case Study](https://github.com/shadman-Browncheez/farmer-support-app-se)** | SRS, user stories, UML, Figma UI, Git workflow and 10 test cases for a farmer marketplace app |
 | 👁️ **EOG-Based Hands-Free Laptop Control** | Controlling a laptop with eye-movement signals |
 | ❤️ **Heart Disease Prediction** | Machine-learning classification models |
 | ⚽ **European Football Match Data Analysis** | Exploratory data analysis in Python |
