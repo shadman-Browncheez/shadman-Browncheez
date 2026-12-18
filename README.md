@@ -52,7 +52,7 @@ A desktop cafe app with a food menu and billing, table reservations and bKash, N
 <code>Java</code> <code>Swing</code> <code>OOP</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shadman-Browncheez/airplane-landing-opengl"><img src="https://raw.githubusercontent.com/shadman-Browncheez/airplane-landing-opengl/HEAD/assets/banner.svg" width="100%"/></a>
+<a href="https://github.com/shadman-Browncheez/airplane-landing-opengl"><img src="https://raw.githubusercontent.com/shadman-Browncheez/https://raw.githubusercontent.com/shadman-Browncheez/airplane-landing-opengl/HEAD/banner.svg/banner.svg" width="100%"/></a>
 <b><a href="https://github.com/shadman-Browncheez/airplane-landing-opengl">Airplane Landing Scene</a></b><br/>
 An animated OpenGL airport with day/night, rain, wind and moving planes and cars, all drawn from primitives.<br/>
 <code>C++</code> <code>OpenGL</code> <code>GLUT</code>
