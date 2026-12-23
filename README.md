@@ -7,6 +7,7 @@
 </a>
 
 <p>
+  <a href="https://www.sadabshadman.com"><img src="https://img.shields.io/badge/Portfolio-sadabshadman.com-38B6FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/sadab-shadman-38b3081b6"><img src="https://img.shields.io/badge/LinkedIn-Sadab_Shadman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:sadabshadman@gmail.com"><img src="https://img.shields.io/badge/Email-sadabshadman%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=shadman-Browncheez&style=for-the-badge&color=7c3aed&label=Profile+views"/>
@@ -23,6 +24,7 @@
 - 🌐 I build full-stack web apps with **React, Next.js, Node.js, Express and NestJS**, backed by **PostgreSQL and MySQL**
 - 🤖 I work on **machine learning and data analysis**: classification, deep learning and NLP
 - 🎬 Former video editor at **Studio Megher Dhakka**
+- 🔗 Portfolio: **[sadabshadman.com](https://www.sadabshadman.com)**
 - 📍 Dhaka, Bangladesh
 
 ---
